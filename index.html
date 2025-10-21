@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mixlr Clone</title>
+    <link rel="stylesheet" href="./mixlr.css">
+    <script src="https://kit.fontawesome.com/b213b67858.js" crossorigin="anonymous"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg bg-white py-3">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="data:image/png;base64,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"
+                    alt="Logo" width="100">
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 d-flex align-items-center gap-3">
+                    <li class="nav-item"><a class="nav-link" href="#">Solutions</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Use Cases</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Customers</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Listen</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Pricing</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Login</a></li>
+                    <li class="nav-item">
+                        <button class="cc me-2"><i class="fa-solid fa-circle-plus"  style="color: #de1749;"></i>Get Started</button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="text-center py-5 text">
+        <div class="container">
+            <h1>Get your audio <br> to your audience</h1>
+            <p>Professional tools for audio, made simple</p>
+            <button class="btn btn-light btn1">Start streaming now!</button>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-5 features">
+        <div class="container">
+            <!-- Feature 1 -->
+            <div class="row align-items-center mb-5">
+                <div class="col-lg-6 col-md-12 mb-3 mb-lg-0">
+                    <h2>Our broadcast apps with your audio setup</h2>
+                    <p>Plug and play your audio into the mobile or desktop broadcast app. Keep it simple with one audio
+                        source for mobile. Or use the desktop app for a mix of audio input and a playlist of sounds.
+                        Your audio, done your way.</p>
+                </div>
+                <div class="col-lg-6 col-md-12">
+                    <img src="https://d23yw4k24ca21h.cloudfront.net/assets/home/list-feature-audio-setup-1408-e8c2aecbf22ae9db1ec8bc6f056ae2f6028edda5720ecef0a7a2250c4f94d6c3.webp"
+                        alt="" class="img-fluid">
+                </div>
+            </div>
+
+            <!-- Feature 2 -->
+            <div class="row align-items-center mb-5">
+                <div class="col-lg-6 col-md-12 order-lg-2 mb-3 mb-lg-0">
+                    <h2>No limits to audience size</h2>
+                    <p>Reach an audience as big as you need. Connect, chat and engage with listeners all over the world
+                        with the confidence that everyone will be able to connect to your live stream. Mixlr has
+                        dedicated servers set aside, allowing you to scale your broadcasts as big as you need without
+                        extra costs.</p>
+                </div>
+                <div class="col-lg-6 col-md-12 order-lg-1">
+                    <img src="https://d23yw4k24ca21h.cloudfront.net/assets/home/list-feature-audience-1408-05728c3569fdabb2cc994c909b55b320e8d0bb11fa52574aa0361e619a6c8ed9.webp"
+                        alt="" class="img-fluid">
+                </div>
+            </div>
+
+            <!-- Feature 3 -->
+            <div class="row align-items-center mb-5">
+                <div class="col-lg-6 col-md-12 mb-3 mb-lg-0">
+                    <h2>Your own channel, a custom website for audio</h2>
+                    <p>This is where all your audio is hosted. People can listen live while chatting or play back
+                        recordings. The custom players are ad-free, feature audio visuals and an immersive full-screen
+                        experience. Brand your channel with a logo, custom background and personalized URL. It's your
+                        site for your audio.</p>
+                </div>
+                <div class="col-lg-6 col-md-12">
+                    <img src="https://d23yw4k24ca21h.cloudfront.net/assets/home/list-feature-personalise-1408-152306bd700fbae5a81f3f727cb3db712421d33885bb3323a6d1c290f61eddd3.webp"
+                        alt="" class="img-fluid">
+                </div>
+            </div>
+
+            <!-- Feature 4 -->
+            <div class="row align-items-center mb-5">
+                <div class="col-lg-6 col-md-12 mb-3 mb-lg-0">
+                    <h2>Showcase your recordings collection</h2>
+                    <p>Record your broadcasts and publish them to your channel when you're ready. Listeners can visit
+                        your entire archive of past broadcasts and share direct links to their favorites.</p>
+                </div>
+                <div class="col-lg-6 col-md-12">
+                    <img src="https://d23yw4k24ca21h.cloudfront.net/assets/home/list-feature-recordings-1408-e2290b3985d03bc235d9295b3aa85e166a553a25e9654e5f4ba84bba4ca7073f.webp"
+                        alt="" class="img-fluid">
+                </div>
+            </div>
+
+            <!-- Feature 5 -->
+            <div class="row align-items-center mb-5">
+                <div class="col-lg-6 col-md-12 mb-3 mb-lg-0">
+                    <h2>Custom embeddable Player</h2>
+                    <p>Make it easier for people to come across your audio. Embed an ad-free player to your other
+                        existing sites to promote your audio content. It's as simple as copying and pasting an HTML
+                        widget code.</p>
+                </div>
+                <div class="col-lg-6 col-md-12">
+                    <img src="https://d23yw4k24ca21h.cloudfront.net/assets/home/list-feature-embeddable-1408-582c46d978d3f8f0e31f6e3743ab07ddc6691b05f319c8cf50ea444a07aa8121.webp"
+                        alt="" class="img-fluid">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="d-flex justify-content-center">
+        <div>
+            <h1>And there is more......</h1>
+        </div>
+    </section>
+
+    <section>
+        <div class="container" style="margin-top: 20px;">
+            <div class="row">
+                <div class=" col-lg-6 col-md-6">
+                    <img src="https://d23yw4k24ca21h.cloudfront.net/assets/home/feature-scheduling-ee07b25478bdeed93fd6c1f396073e0fc00a181bb33b4146a57822a09bb63f1d.svg"
+                        alt="" class="img-fluid mb-3">
+                    <h1 style="font-size: 20px;">One link, two functions</h1>
+                    <p style="font-size: 16px;">Your scheduled event automatically turns into a live stream page with
+                        chat as soon as you go live. Use only one link to promote your event in advance and during your
+                        broadcast.</p>
+
+                </div>
+
+                <div class=" col-lg-6 col-md-6">
+                    <img src="https://d23yw4k24ca21h.cloudfront.net/assets/home/feature-stats-c6266785ea6387013492c0187b31f4ebf449ca103bec659eab584cb672c41851.svg"
+                        alt="" class="img-fluid mb-3">
+                    <h1 style="font-size:20px">Top level listener stats </h1>
+                    <p style="font-size: 16px;">Keep informed on how well your broadcasts are performing with
+                        end-of-broadcast and weekly stats emails. Get numbers on your unique listeners, chat messages
+                        and hearts.</p>
+                </div>
+            </div>
+
+            <div class="row align-items-center ">
+                <div class="col-lg-6 col-md-6">
+
+                    <img src="https://d23yw4k24ca21h.cloudfront.net/assets/home/feature-privacy-6f19d6d6ebb0e5ea7cb043db5826b29e8796250b79e5f469863cb278b108947d.svg"
+                        alt="" class="img-fluid mb-3">
+                    <h1 style="font-size: 20px;">Private access to your channel</h1>
+                    <p style="font-size: 16px;">Decide who can access your channel with access settings enabled. Remain
+                        private indefinitely or create one-off exclusive audio content for select listeners only.</p>
+                </div>
+
+                <div class="col-lg-6 col-md-6">
+                    <img src="https://d23yw4k24ca21h.cloudfront.net/assets/home/feature-stats-c6266785ea6387013492c0187b31f4ebf449ca103bec659eab584cb672c41851.svg"
+                        alt="" class="img-fluid mb-3">
+                    <h1 style="font-size:20px">Detailed listener metrics</h1>
+                    <p style="font-size: 16px;">See how many unique listeners connected, how long for, and which
+                        countries or cities they tuned in from. View your listener stats over any selectable time
+                        period, and export the most relevant data as an easy to use spreadsheet file.F</p>
+
+                </div>
+
+                <div class="row align-items-center ">
+                    <div class="col-md-6 col-lg-6">
+
+                        <img src="https://d23yw4k24ca21h.cloudfront.net/assets/home/feature-scheduling-ee07b25478bdeed93fd6c1f396073e0fc00a181bb33b4146a57822a09bb63f1d.svg"
+                            alt="" class="img-fluid mb-3">
+                        <h1 style="font-size: 20px;">Optimal audio quality</h1>
+                        <p style="font-size: 16px;">Control audio quality as needed to suit bandwidth restrictions or to
+                            match the quality required for your type of content. With the desktop app, you can switch
+                            between low, standard, and high quality audio even while broadcasting.</p>
+                    </div>
+                    <div class="col-md-6 col-lg-6">
+                        <img src="https://d23yw4k24ca21h.cloudfront.net/assets/home/feature-stats-c6266785ea6387013492c0187b31f4ebf449ca103bec659eab584cb672c41851.svg"
+                            alt="" class="img-fluid mb-3">
+                        <h1 style="font-size:20px">Go white label </h1>
+                        <p style="font-size: 16px;" style="align-items: center;">With a unique livestream URL, you're
+                            free
+                            to build your own website, app
+                            or player around your live audio. We encode your livestream URL in mp3 format at a quality
+                            of
+                            128kbps.</p>
+
+                    </div>
+                </div>
+
+            </div>
+
+
+        </div>
+    </section>
+
+    <section>
+
+        <div class="text-center py-5">
+            <p class="fs-1">Become a Mixlr audio creator today</p>
+
+            <button class="fisrt-btn border align-items-center fs-3"
+                style="background-color:red; color:white; border-radius: 9999px; padding: 10px 30px; ">Start
+                streaming now</button>
+        </div>
+    </section>
+
+
+    <section>
+        <div class="first mb-3 col-lg-none">
+            <img src="./media/mxlr.png" alt="">
+        </div>
+        <div class="second col-lg-none">
+            <img src="/media/mxlr2.png" alt="">
+        </div>
+
+    </section>
+
+       <footer class="bg-light text-center py-4 mt-5">
+
+        <div class="d-flex flex-column flex-lg-row justify-content-center mb-5  gap-3">
+            <a style="text-decoration: none; color: black;" href="http://">Pricing</a>
+            <a style="text-decoration: none; color: black;" href="http://">Blog</a>
+            <a style="text-decoration: none; color: black;" href="http://">Support</a>
+            <a style="text-decoration: none; color: black;" href="http://">Careers</a>
+            <a style="text-decoration: none; color: black;" href="http://">Terms of service</a>
+            <a style="text-decoration: none; color: black;" href="http://">Privacy Policy</a>
+        </div>
+
+        <div class="lirst">
+            <p>© Mixlr Ltd 2025 - All rights reserved</p>
+        </div>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    </footer>
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
